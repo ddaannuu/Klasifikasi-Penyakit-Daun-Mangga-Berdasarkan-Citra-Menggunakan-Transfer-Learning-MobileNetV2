@@ -1,0 +1,1 @@
+# Klasifikasi-Penyakit-Daun-Mangga-Berdasarkan-Citra-Menggunakan-Transfer-Learning-MobileNetV2
